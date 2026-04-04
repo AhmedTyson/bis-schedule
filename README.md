@@ -1,4 +1,4 @@
-# <img src="https://api.iconify.design/lucide:calendar.svg?color=%238A2BE2" width="32" height="32" align="center" /> BIS Schedule Search
+# <img src="https://api.iconify.design/lucide/calendar.svg?color=%238A2BE2" width="32" height="32" align="center" /> BIS Schedule Search
 
 > **Bilingual (Arabic/English) schedule search web app for BIS Level 3 students.**
 > Lightning-fast, offline-capable, and precision-engineered for mobile-first academic navigation.
@@ -13,7 +13,7 @@
 
 ---
 
-## <img src="https://api.iconify.design/lucide:list.svg?color=%238A2BE2" width="20" height="20" align="center" /> Table of Contents
+## <img src="https://api.iconify.design/lucide/list.svg?color=%238A2BE2" width="20" height="20" align="center" /> Table of Contents
 
 - [Overview](#overview)
 - [Features](#-features)
@@ -35,7 +35,7 @@ Built with **zero build tooling** — no Webpack, no Vite, no Babel. The archite
 
 ---
 
-## <img src="https://api.iconify.design/lucide:sparkles.svg?color=%238A2BE2" width="20" height="20" align="center" /> Features
+## <img src="https://api.iconify.design/lucide/sparkles.svg?color=%238A2BE2" width="20" height="20" align="center" /> Features
 
 | Feature               | Description                                                                      |
 | --------------------- | -------------------------------------------------------------------------------- |
@@ -53,7 +53,7 @@ Built with **zero build tooling** — no Webpack, no Vite, no Babel. The archite
 
 ---
 
-## <img src="https://api.iconify.design/lucide:cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Stack
+## <img src="https://api.iconify.design/lucide/cpu.svg?color=%238A2BE2" width="20" height="20" align="center" /> Tech Stack
 
 | Layer              | Technology                                       |
 | ------------------ | ------------------------------------------------ |
@@ -68,7 +68,7 @@ Built with **zero build tooling** — no Webpack, no Vite, no Babel. The archite
 
 ---
 
-## <img src="https://api.iconify.design/lucide:git-pull-request.svg?color=%238A2BE2" width="20" height="20" align="center" /> Architecture
+## <img src="https://api.iconify.design/lucide/git-pull-request.svg?color=%238A2BE2" width="20" height="20" align="center" /> Architecture
 
 **Philosophy: The "No Build Step" Approach**
 
@@ -110,7 +110,7 @@ index.html  →  app.js (Entry Point)
 
 ---
 
-## <img src="https://api.iconify.design/lucide:folder-tree.svg?color=%238A2BE2" width="20" height="20" align="center" /> Project Structure
+## <img src="https://api.iconify.design/lucide/folder-tree.svg?color=%238A2BE2" width="20" height="20" align="center" /> Project Structure
 
 ```
 bis-schedule/
@@ -170,7 +170,7 @@ bis-schedule/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:zap.svg?color=%238A2BE2" width="20" height="20" align="center" /> Performance Optimizations
+## <img src="https://api.iconify.design/lucide/zap.svg?color=%238A2BE2" width="20" height="20" align="center" /> Performance Optimizations
 
 | Optimization                 | Impact                                                      |
 | ---------------------------- | ----------------------------------------------------------- |
@@ -184,7 +184,7 @@ bis-schedule/
 
 ---
 
-## <img src="https://api.iconify.design/lucide:rocket.svg?color=%238A2BE2" width="20" height="20" align="center" /> Getting Started
+## <img src="https://api.iconify.design/lucide/rocket.svg?color=%238A2BE2" width="20" height="20" align="center" /> Getting Started
 
 ```bash
 # Clone the repository
@@ -204,7 +204,7 @@ Open `http://localhost:8000` in your browser.
 
 ---
 
-## <img src="https://api.iconify.design/lucide:globe.svg?color=%238A2BE2" width="20" height="20" align="center" /> Deployment
+## <img src="https://api.iconify.design/lucide/globe.svg?color=%238A2BE2" width="20" height="20" align="center" /> Deployment
 
 The project is pre-configured for Netlify:
 
